@@ -1,0 +1,12 @@
+1:Create django pro and app
+create pro cmd:django-admin startproject Onlinebookstore
+change directory:cd Onlinebookstore
+create pro app:python manage.py startapp bookstore
+note:add bookstore
+
+2:Set up models (models.py)
+run migrations:
+python manage.py makemigrations
+python manage.py migrate
+{% url 'book_detail' book.id %}
+{% url 'add_to_cart' book.id}
